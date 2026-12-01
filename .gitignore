@@ -19,3 +19,6 @@ __pycache__/
 *.csv
 *.png
 !docs/**/*.png
+.venv/
+host/analysis/rate_sweep.csv
+host/analysis/rate_sweep.png
